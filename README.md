@@ -29,6 +29,6 @@ The generated site is written to `out/`.
 
 ## Live site
 
-The GitHub Pages site is available at [https://mahathiii276-coder.github.io/finalpart/](https://mahathiii276-coder.github.io/finalpart/).
+The GitHub Pages site is configured to publish at [https://mahathiii276-coder.github.io/finalpart/](https://mahathiii276-coder.github.io/finalpart/). It will be available after these changes are merged to `main` and the Pages workflow succeeds.
 
 The deployment workflow publishes the `main` branch to GitHub Pages. In the repository settings, configure **Pages → Build and deployment → Source** to **GitHub Actions**.
